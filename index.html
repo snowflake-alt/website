@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Bites</title>
+    <style>
+        /* Reset some default styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fff8f0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #ff6f61;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .section h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #ff6f61;
+        }
+
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .food-item {
+            background-color: #fff5f0;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .food-item:hover {
+            transform: scale(1.05);
+        }
+
+        .food-item img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .food-item h3 {
+            margin-bottom: 10px;
+            color: #ff6f61;
+        }
+
+        .food-item p {
+            font-size: 0.95em;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #ff6f61;
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Delicious Bites</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <p style="text-align:center; max-width:600px; margin:auto;">
+            Welcome to Delicious Bites! We serve the tastiest dishes made from fresh ingredients. 
+            Our mission is to bring joy to your taste buds with every bite.
+        </p>
+    </section>
+
+    <section id="menu" class="section">
+        <h2>Our Menu</h2>
+        <div class="food-grid">
+            <div class="food-item">
+                <img src="https://via.placeholder.com/250x150" alt="Food 1">
+                <h3>Spaghetti Bolognese</h3>
+                <p>Classic Italian pasta with rich meat sauce.</p>
+            </div>
+            <div class="food-item">
+                <img src="https://via.placeholder.com/250x150" alt="Food 2">
+                <h3>Margherita Pizza</h3>
+                <p>Fresh tomatoes, mozzarella, and basil on a crispy crust.</p>
+            </div>
+            <div class="food-item">
+                <img src="https://via.placeholder.com/250x150" alt="Food 3">
+                <h3>Caesar Salad</h3>
+                <p>Crisp romaine, parmesan, croutons, and creamy dressing.</p>
+            </div>
+            <div class="food-item">
+                <img src="https://via.placeholder.com/250x150" alt="Food 4">
+                <h3>Chocolate Cake</h3>
+                <p>Decadent and moist cake topped with rich chocolate ganache.</p>
+            </div>
+        </div>
+    </secti
